@@ -4,7 +4,7 @@ This section covers the system overview, both the main system and the different 
 
 * [Project Requirements](https://github.com/Autofabricantes/Henar-4/wiki/01_System-Overview#project-requirements)
 * [System](https://github.com/Autofabricantes/Henar-4/wiki/01_System-Overview/_edit#system)
-* [Subsystems](https://github.com/Autofabricantes/Henar-3/wiki/01_System/_edit#subsystems)
+
 ***
 
 # Project Requirements
