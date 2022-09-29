@@ -50,6 +50,8 @@ A Diagram of the system would be:
 # System Controls
 This section shows some valuable diagrams about the **Henar#4** controls
 
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_PadID.png?raw=true)
+
 ![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_Activation.png?raw=true)
 
 ![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_Instrument.png?raw=true)
