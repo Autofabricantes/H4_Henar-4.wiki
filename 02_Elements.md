@@ -52,8 +52,9 @@ To correctly connect the Arduino to the RPI while powering the board with 12V, i
 ## Bill of Materials BOM
 A detailled BOM can be found in the Element files of the repository.
 
-***
 ![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/02_Elements/H4_PadController_Rev_2/00_Documentation/H4_Pad_01.png?raw=true)
+
+***
 
 # H4_PadController
 ## General Description
@@ -76,6 +77,8 @@ No problems have been detected on this board.
 ## Bill of Materials BOM
 A detailled BOM can be found in the Element files of the repository.
 
+***
+
 # H4_Cover
 ## General Description
 The H4_Cover is a 3D printed model to cover the LEDs of the H4_PadController.
@@ -87,6 +90,8 @@ H4_Cover_Rev_1: First release.
 
 ## Detected Problems or Improvements
 No problems have been detected on this element.
+
+***
 
 # Velostat Sensor
 ## General Description
