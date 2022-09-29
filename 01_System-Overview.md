@@ -1,6 +1,6 @@
 This section covers the system overview, both the main system and the different subsystems. The elements referred in this sections are described in detailled (interface, dimensions, etc) in the _**02_Elements**_ section of this _Wiki_.
 
-## **Content:**
+# **Content:**
 
 * [Project Requirements](https://github.com/Autofabricantes/Henar-4/wiki/01_System-Overview#project-requirements)
 * [System](https://github.com/Autofabricantes/H4_Henar-4/wiki/01_System-Overview#system)
