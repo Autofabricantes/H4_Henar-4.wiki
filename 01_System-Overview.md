@@ -4,6 +4,7 @@ This section covers the system overview, both the main system and the different 
 
 * [Project Requirements](https://github.com/Autofabricantes/Henar-4/wiki/01_System-Overview#project-requirements)
 * [System](https://github.com/Autofabricantes/H4_Henar-4/wiki/01_System-Overview#system)
+* [System Controls](https://github.com/Autofabricantes/H4_Henar-4/wiki/01_System-Controls#system)
 
 ***
 
@@ -43,3 +44,20 @@ The **Henar#4** is a MIDI Instrument, regarding the following elements:
 A Diagram of the system would be:
 
 ![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_FullSystem.png)
+
+***
+
+# System Controls
+This section shows some valuable diagrams about the **Henar#4** controls
+
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_Activation.png?raw=true)
+
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_Instrument.png?raw=true)
+
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_Instrument.png?raw=true)
+
+This are the original diagrams for the device:
+
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_PanelDesign_00.png?raw=true)
+
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_PanelDesign_01.png?raw=true)
