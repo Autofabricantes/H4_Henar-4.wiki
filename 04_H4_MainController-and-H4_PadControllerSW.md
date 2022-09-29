@@ -5,9 +5,13 @@ This section covers the 2 main SW of the System:
 
 # **Content:**
 [H4_MainController](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_maincontroller)
+
 [H4_MIDIController](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_midicontroller)
+
 [H4_LEDSignal](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_ledsignal)
+
 [H4_PADController](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_padcontroller)
+
 [H4_MainController Functions & Structures](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_maincontroller-functions--structures)
 ***
 # **H4_MainController**
