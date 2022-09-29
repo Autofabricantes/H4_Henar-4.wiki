@@ -44,10 +44,10 @@ To summarize with, the _H4_MainController_ is the brain and main board of the MI
 The detected problems and improvements detected for this element are:
 #### Power Supply Problem of J_I2C
 A wire must be taken from J_PW o J_I2C_0, J_I2C_1 in VCC Pin (9-12V):
-![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/02_Elements/H4_MainController_Rev_1/00_Documentation/H4_MainController_Rev_1_3DModel_TOP.png?raw=true)
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/02_Elements/H4_MainController_Rev_1/00_Documentation/H4_MainController_Fix_01.png?raw=true)
 #### Arduino Leonardo Power Supply Problem
 To correctly connect the Arduino to the RPI while powering the board with 12V, isolate the RAW/5V Signal from VCC_IN by a quirurgic cut as shown in the image:
-![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/02_Elements/H4_MainController_Rev_1/00_Documentation/H4_MainController_Rev_1_3DModel_TOP.png?raw=true)
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/02_Elements/H4_MainController_Rev_1/00_Documentation/H4_MainController_Fix_00.png?raw=true)
 ### Bill of Materials BOM
 A detailled BOM can be found in the Element files of the repository.
 
