@@ -2,11 +2,9 @@ This section covers a variety of problems detected and their solutions ,along wi
 
 # **Content:**
 
-* [H4_MainController](https://github.com/Autofabricantes/H4_Henar-4/wiki/02_Elements/_edit#h4_maincontroller)
-* [H4_PadController](https://github.com/Autofabricantes/H4_Henar-4/wiki/02_Elements/_edit#h4_padcontroller)
-* [H4_Cover](https://github.com/Autofabricantes/H4_Henar-4/wiki/02_Elements/_edit#h4_cover)
-* [Velostat Sensor](https://github.com/Autofabricantes/H4_Henar-4/wiki/02_Elements#velostat-sensor)
+* [Problems & Solutions](https://github.com/Autofabricantes/H4_Henar-4/wiki/05_Problem-Solving-%26-Guides/_edit#problems--solutions)
 
 ***
 
-# Programming the device
+# Problems & Solutions
+![](https://github.com/Autofabricantes/H4_Henar-4/blob/master/01_Documentation/00_SystemDiagrams/H4_Diagram_CommonProblems_00.png?raw=true)
