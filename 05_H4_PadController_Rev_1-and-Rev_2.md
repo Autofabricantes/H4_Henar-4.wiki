@@ -11,7 +11,7 @@ To porgram the H4_PadController, you must provide and **Arduino UNO as an SPI pr
 
 In new ATM328 microcontrollers, you may need to install the _Bootloader _first.
 
-### 3. Configuration in code
+# 3. Configuration in code
 
 The _H4_PadController _SW must not be heavily configured, due to it being managed through I2C from the _H4_MainBoard_ for configuration.
 
