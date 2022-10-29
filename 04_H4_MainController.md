@@ -1,7 +1,6 @@
-This section covers the 2 main SW of the System:
+This section covers the Main SW of the System:
 
 1. H4_MainController SW for Arduino Leonardo
-2. H4_PadController SW for Arduino UNO / Arduino NANO (Documente on code, I'm really very tired)
 
 # **Content:**
 [H4_MainController](https://github.com/Autofabricantes/H4_Henar-4/wiki/04_H4_MainController-SW/_edit#h4_maincontroller)
